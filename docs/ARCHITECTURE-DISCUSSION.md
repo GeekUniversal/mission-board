@@ -1,6 +1,6 @@
 # Architecture discussion — one product, multiple runtimes
 
-Status: proposal for owner review · 2026-12-31. The current code and protocol remain unchanged. Read [blueprint](BLUEPRINT.md), [assistant contract](AI-CONTRACT.md), [feature backlog](FEATURE-BACKLOG.md) and [build checkpoint](BUILD-BACKLOG.md).
+Status: approved product direction with implementation proposals for owner review · 2026-12-31. The current code and protocol remain unchanged. Read [blueprint](BLUEPRINT.md), [assistant contract](AI-CONTRACT.md), [feature backlog](FEATURE-BACKLOG.md) and [build checkpoint](BUILD-BACKLOG.md).
 
 ## Requirements and decisions
 
@@ -8,6 +8,16 @@ Status: proposal for owner review · 2026-12-31. The current code and protocol r
 - The owner wants a practical assistant collaboration workflow: creation of missions, targeted edits, notes, evidence, progress, and eventually scoped routine maintenance. The connection must coexist with direct manual edits.
 - Multiple languages are permitted. Every additional implementation must pay for its build, testing and maintenance costs. No final language, shell, database, hosting, sync or licensing decision is made here.
 - The public product currently implements B01 in TypeScript. It is the baseline to test before replacing any behavior. The existing private multi-language prototype is a separate experiment, with browser-side JavaScript, Rust and C++ compiled to WebAssembly, and a Python companion. Its experimental data contract is not compatible with the public 0.2 contract. Keep all personal material outside this repository.
+
+### Accepted direction — optional accounts and cross-device workspaces
+
+Decision date: 2026-12-31. Users can use Mission Board without an account. Users who choose to sign in to their own Mission Board account should be able to open and modify the same workspace from a supported browser, phone and installed desktop application. The account and synchronization are opt-in. Local data ownership and manual operation remain product requirements. Self-hosting is a desired option. No identity provider, backend, sync protocol, database or deployment order is selected yet.
+
+Acceptance target: on two supported devices, sign into the same account, open the same workspace and confirm that a mission creation and subsequent note edit appear in both clients. Verify sign-out and a separate account cannot read the workspace, and a local-only user can still capture, reopen and export work without signing in. Test failure and recovery, not just a successful demo.
+
+### Engineering principles
+
+The owner prefers a straightforward implementation with advanced user-facing functionality. Use multiple languages when they serve a concrete purpose, and retain the smallest practical number of dependencies and services. Favor cohesive components, clear and documented interfaces, readable code, reusable validation, testable behavior, trustworthy provenance, safe defaults and reversible migrations. Avoid speculative infrastructure or duplicated domain rules. Protect private data, respect user consent and software licenses, and distinguish verified behavior from intentions. These are guiding principles; apply them in context rather than as a rigid pattern checklist.
 
 ## 1. How languages can work together
 
@@ -97,7 +107,7 @@ Proposed permissions for discussion: approve individual changes by default; opti
 
 ## 6. Questions for collaborative design
 
-1. Which storage mode matters most first: hosted synchronized private workspace for use anywhere, local-only with a reachable agent, or local-first with optional sync?
+1. **Product direction decided:** optional account and synchronized access from web, phone and desktop, alongside account-free local use. Discuss identity and storage choices one at a time.
 2. Should routine mission creation and note append have standing scoped approval, while completion or sensitive changes require review?
 3. Should the first installed alpha use the same web interface packaged with a native shell, or is a fully native UI a requirement? Test actual navigation and install behavior before committing.
 4. Which component would benefit enough from Rust, C++, Python or C# to justify an extra compiler, runtime or bridge?
@@ -111,4 +121,4 @@ Proposed permissions for discussion: approve individual changes by default; opti
 - B10/F25: verify a real authorized assistant/client connection and scoped changes from a separate session. F28 covers optional synchronized workspaces. Do not announce cross-device sync or live assistant maintenance before an end-to-end test.
 - B08/F29/F30: package the verified application, begin with an available Linux machine and expand platform by platform.
 
-No code or storage changes are part of this discussion record. Record the chosen alternatives as decisions only after discussion and evidence.
+No code or storage changes are part of this discussion record. Discuss one design question at a time and record choices after discussion and evidence. Open implementation questions remain proposals.
