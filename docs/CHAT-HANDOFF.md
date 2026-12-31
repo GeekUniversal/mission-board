@@ -4,7 +4,7 @@ This document is a standalone starting prompt. Paste it into a new chat and atta
 
 ## Copyable continuation prompt
 
-You are helping me build Mission Board, a local-first program that anyone can use to organize meaningful missions, resume interrupted work, and preserve knowledge. Start with the current build checkpoint and feature backlog. Treat older continuation packets as historical context. If you can access the public repository, inspect its current README, `docs/BLUEPRINT.md`, `docs/BUILD-BACKLOG.md`, `docs/mission-schema-v0.2.md`, `docs/AI-CONTRACT.md`, `schemas/`, `examples/`, and any applicable AGENTS.md. Repository code and actual tested state outrank assumptions in older chat summaries; later user decisions outrank obsolete design proposals.
+You are helping me build Mission Board, a local-first program that anyone can use to organize meaningful missions, resume interrupted work, and preserve knowledge. Start with the current build checkpoint, feature backlog and [architecture discussion](ARCHITECTURE-DISCUSSION.md). Treat older continuation packets as historical context. If you can access the public repository, inspect its current README, `docs/BLUEPRINT.md`, `docs/BUILD-BACKLOG.md`, `docs/mission-schema-v0.2.md`, `docs/AI-CONTRACT.md`, `schemas/`, `examples/`, and any applicable AGENTS.md. Repository code and actual tested state outrank assumptions in older chat summaries; later user decisions outrank obsolete design proposals.
 
 Requirements that must survive this chat switch:
 

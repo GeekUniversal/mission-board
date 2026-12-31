@@ -4,6 +4,7 @@ Checkpoint: 2026-12-31. Design/protocol 0.2. **B01's in-memory TypeScript core i
 
 ## Changelog and next action
 
+- 2026-12-31 — Documented [polyglot design and connected-assistant options](ARCHITECTURE-DISCUSSION.md). Web/manual access remains supported. Propose a fictional private inbox or local-service pilot; do not move real workspaces or change the implementation order without reviewing the design. B02 remains next.
 - 2026-12-31 — Rechecked the B01 baseline at [87b1e72](https://github.com/GeekUniversal/mission-board/commit/87b1e7224154d05f3048d7aefae8ef7d3205d50e) and [recorded results](VALIDATION.md). Added a [feature backlog with acceptance checks](FEATURE-BACKLOG.md) and corrected the chat handoff. Documentation only. No change to the protocol, code or release commitments.
 - 2026-09-17 — Established portable contracts and implemented B01.
 

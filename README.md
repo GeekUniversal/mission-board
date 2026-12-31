@@ -6,6 +6,7 @@ A local-first project memory and navigation tool designed for people who juggle 
 
 ## Start here
 
+- [Architecture discussion](docs/ARCHITECTURE-DISCUSSION.md) — language boundaries, web and installed editions, and connected assistant design proposals.
 - [Complete project blueprint](docs/BLUEPRINT.md) — product, UX, architecture, decisions, roadmap and acceptance gates.
 - [Continue in a regular chat](docs/CHAT-HANDOFF.md) — copyable prompt and accurate development checkpoint.
 - [Feature backlog](docs/FEATURE-BACKLOG.md) — product goals, proposed priorities and acceptance checks.
