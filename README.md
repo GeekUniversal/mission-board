@@ -8,6 +8,7 @@ A local-first project memory and navigation tool designed for people who juggle 
 
 - [Complete project blueprint](docs/BLUEPRINT.md) — product, UX, architecture, decisions, roadmap and acceptance gates.
 - [Continue in a regular chat](docs/CHAT-HANDOFF.md) — copyable prompt and accurate development checkpoint.
+- [Feature backlog](docs/FEATURE-BACKLOG.md) — product goals, proposed priorities and acceptance checks.
 - [Build backlog](docs/BUILD-BACKLOG.md) — bounded implementation tasks and next action.
 - [Assistant operating contract](docs/AI-CONTRACT.md) — embedded instructions and truthful update behavior.
 - [Mission schema v0.2](docs/mission-schema-v0.2.md) — portable data and update semantics.

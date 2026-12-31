@@ -45,3 +45,13 @@ The core treats imported Markdown as inert data and exposes no shell, filesystem
 - No UI, accessibility, browser download, desktop shell, packaging or end-user installation test.
 - No real chatbot connection, automatic application, provider compatibility, Git workspace synchronization or remote publication.
 - Provenance labels remain attributed claims, not cryptographic proof that reported work occurred.
+
+## 2026-12-31 · B01 repeat check
+
+Reconstructed the tracked files at `87b1e72` from GitHub. The local Git index matched the upstream tree `994124444ada0159835f419fee2c4c780a732e28` before documentation edits. Used Linux, Node 24.24.0, Python 3.12 and jsonschema 4.26.0.
+
+- Installed locked dependencies with `npm ci --ignore-scripts --no-audit --no-fund`.
+- `npm run check` regenerated the declarations with no diff, passed type checking and passed 23 of 23 Vitest tests.
+- `python3 tools/validate_spec.py` passed 32 of 32 specification tests.
+
+This confirms the in-memory baseline only. The B01 limitations above still apply. No private data or prototype assets were used as product fixtures.

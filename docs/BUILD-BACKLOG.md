@@ -1,6 +1,13 @@
 # Mission Board build backlog and checkpoint
 
-Checkpoint: 2026-09-17. Design/protocol 0.2. **B01's in-memory TypeScript core is implemented and tested; end-user software does not yet exist.**
+Checkpoint: 2026-12-31. Design/protocol 0.2. **B01's in-memory TypeScript core is implemented and tested; end-user software does not yet exist.**
+
+## Changelog and next action
+
+- 2026-12-31 — Rechecked the B01 baseline at [87b1e72](https://github.com/GeekUniversal/mission-board/commit/87b1e7224154d05f3048d7aefae8ef7d3205d50e) and [recorded results](VALIDATION.md). Added a [feature backlog with acceptance checks](FEATURE-BACKLOG.md) and corrected the chat handoff. Documentation only. No change to the protocol, code or release commitments.
+- 2026-09-17 — Established portable contracts and implemented B01.
+
+Collect feedback on capture and Resume before selecting the next prototype scope. The next engineering task remains B02. Keep private experiments outside this repository.
 
 ## Completed in this foundation batch
 
@@ -74,7 +81,7 @@ Keep this concise; deeper explanation belongs in the corresponding technical doc
 
 ## Pending owner decisions
 
-License before distributable release; supported first-release operating systems; eventual business model; first connected adapter based on tested availability. None is a reason to restart the schema or delay B01.
+License before distributable release; supported first-release operating systems; eventual business model; first connected adapter based on tested availability. None is a reason to restart the schema or delay B02.
 
 ## Exact next action
 
