@@ -13,7 +13,15 @@ Status: approved product direction with implementation proposals for owner revie
 
 Decision date: 2026-12-31. Users can use Mission Board without an account. Users who choose to sign in to their own Mission Board account should be able to open and modify the same workspace from a supported browser, phone and installed desktop application. The account and synchronization are opt-in. Local data ownership and manual operation remain product requirements. Self-hosting is a desired option. No identity provider, backend, sync protocol, database or deployment order is selected yet.
 
-Acceptance target: on two supported devices, sign into the same account, open the same workspace and confirm that a mission creation and subsequent note edit appear in both clients. Verify sign-out and a separate account cannot read the workspace, and a local-only user can still capture, reopen and export work without signing in. Test failure and recovery, not just a successful demo.
+Synchronization choice approved on 2026-12-31:
+
+- Local-only: work without an account or remote synchronization.
+- Manual synchronization: an opted-in synchronized workspace remains editable offline. Send and receive workspace changes only when the user explicitly initiates synchronization.
+- Automatic synchronization: when enabled, save locally and synchronize pending edits when connectivity returns.
+
+Proposed safeguards: show the active mode, pending edits, last successful sync and failures; preserve unsent work through restarts and mode changes; prevent silent overwrites. The default mode, settings granularity, conflict resolution and transport remain undecided.
+
+Acceptance target: on two supported devices, sign into the same account, open the same workspace and confirm that a mission creation and subsequent note edit appear in both clients. Verify sign-out and a separate account cannot read the workspace, and a local-only user can still capture, reopen and export work without signing in. Verify manual mode does not transfer workspace changes after reconnecting until sync is requested; automatic mode does. Verify pending edits survive an interrupted sync and restart. Test failure and recovery, not just a successful demo.
 
 ### Engineering principles
 
@@ -107,7 +115,7 @@ Proposed permissions for discussion: approve individual changes by default; opti
 
 ## 6. Questions for collaborative design
 
-1. **Product direction decided:** optional account and synchronized access from web, phone and desktop, alongside account-free local use. Discuss identity and storage choices one at a time.
+1. **Product direction decided:** optional account and synchronized access from web, phone and desktop, alongside account-free local use and user-selectable manual or automatic synchronization. Discuss identity and storage choices one at a time.
 2. Should routine mission creation and note append have standing scoped approval, while completion or sensitive changes require review?
 3. Should the first installed alpha use the same web interface packaged with a native shell, or is a fully native UI a requirement? Test actual navigation and install behavior before committing.
 4. Which component would benefit enough from Rust, C++, Python or C# to justify an extra compiler, runtime or bridge?
